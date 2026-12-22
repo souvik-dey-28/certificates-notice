@@ -1,0 +1,94 @@
+🚀 SAP Certified – Joule Studio Developer (C_JSD)
+Free SAP Certification Campaign 2026–2027
+
+Get Certified in Agentic Development using SAP Joule Studio!
+
+This certification is an excellent opportunity for freshers, students and working professionals interested in SAP, Artificial Intelligence, Agentic AI and automation.
+
+🎯 Who Should Apply?
+Freshers and students
+Finance and Accounting professionals
+HR professionals
+SAP Functional Consultants
+Cloud and DevOps professionals
+IT and Software Developers
+ABAP and SAP BTP Developers
+Professionals planning to switch technologies
+📅 1. Important Deadlines
+Activity	Deadline
+Claim free exam voucher	31 December 2026
+Planned exam date	20 January 2027
+Campaign exam completion deadline	31 January 2027
+
+Important: Claim your free exam attempt before 31 December 2026. Confirm that your individual attempt remains valid until your planned January exam date.
+
+🎓 2. Certification Details
+Detail	Information
+Certification	SAP Certified – Joule Studio Developer
+Exam Code	C_JSD
+Passing Score	60%
+Assessment	1 Scenario-Based Activity
+Exam Duration	2 Hours
+Free Attempt	1 Attempt through the campaign
+Benefits
+One free certification attempt.
+No paid SAP Learning Hub subscription required.
+No promotional code required.
+Access to SAP Joule Studio learning materials.
+Pre-configured practical environment.
+Hands-on AI agent development experience.
+👤 3. Create Your SAP Universal ID
+
+Official link: https://account.sap.com/
+
+Create a free SAP Universal ID or verify your existing account.
+
+Username Creation Guide
+
+Follow these username requirements:
+
+Maximum 30 characters.
+Only Latin letters (A–Z, a–z).
+Numbers (0–9) are allowed.
+Underscores (_) are allowed.
+Hyphens/dashes (-) are allowed.
+Spaces and other special characters are not allowed.
+
+Recommended username format:
+
+FirstName_LastName-Number
+
+Examples:
+
+Rahul_Sharma-28
+Amit_Kumar-25
+Priya_Singh-2026
+Arjun_Das-28
+
+Use your own preferred username. These are illustrative examples.
+
+Understanding the Symbols
+Symbol	Name	Purpose
+_	Underscore	Separates first and last name
+-	Hyphen/Dash	Separates last name and number
+📧 4. Primary and Secondary Email Setup
+
+SAP's campaign registration requires two different email addresses linked to your SAP Universal ID.
+
+Primary Email – Google Gmail
+
+Example:
+
+yourname@gmail.com
+
+This is your personal Google Gmail account.
+
+Secondary Email – Microsoft Outlook
+
+Example:
+
+yourname@outlook.com
+
+This is a separate Microsoft Outlook account.
+
+You may also
